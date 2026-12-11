@@ -1,0 +1,62 @@
+{
+  "format_version": "1.8.0",
+  "animations": {
+    "animation.chronicler_pedestal.idle": {
+      "loop": true,
+      "animation_length": 4.0,
+      "bones": {
+        "rune_ring": {
+          "rotation": {
+            "0.0": { "vector": [0, 0, 0] },
+            "4.0": { "vector": [0, 360, 0] }
+          },
+          "position": {
+            "0.0": { "vector": [0, 0, 0] },
+            "2.0": { "vector": [0, 0.75, 0] },
+            "4.0": { "vector": [0, 0, 0] }
+          }
+        },
+        "ritual_halo": {
+          "scale": {
+            "0.0": { "vector": [0.75, 1.0, 0.75] },
+            "2.0": { "vector": [0.85, 1.0, 0.85] },
+            "4.0": { "vector": [0.75, 1.0, 0.75] }
+          }
+        }
+      }
+    },
+    "animation.chronicler_pedestal.ritual_burst": {
+      "loop": false,
+      "animation_length": 1.2,
+      "bones": {
+        "rune_ring": {
+          "rotation": {
+            "0.0": { "vector": [0, 0, 0] },
+            "1.2": { "vector": [0, 720, 0] }
+          },
+          "position": {
+            "0.0": { "vector": [0, 0, 0] },
+            "0.6": { "vector": [0, 2.5, 0] },
+            "1.2": { "vector": [0, 0, 0] }
+          }
+        },
+        "ritual_halo": {
+          "rotation": {
+            "0.0": { "vector": [0, 0, 0] },
+            "1.2": { "vector": [0, -540, 0] }
+          },
+          "scale": {
+            "0.0": { "vector": [0.8, 1.0, 0.8] },
+            "0.5": { "vector": [1.5, 1.0, 1.5] },
+            "1.2": { "vector": [0.8, 1.0, 0.8] }
+          },
+          "position": {
+            "0.0": { "vector": [0, 0, 0] },
+            "0.5": { "vector": [0, 4.0, 0] },
+            "1.2": { "vector": [0, 0, 0] }
+          }
+        }
+      }
+    }
+  }
+}

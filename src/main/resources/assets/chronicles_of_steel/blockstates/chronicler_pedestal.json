@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "chronicles_of_steel:block/chronicler_pedestal"
+      }
+    }
+  ]
+}

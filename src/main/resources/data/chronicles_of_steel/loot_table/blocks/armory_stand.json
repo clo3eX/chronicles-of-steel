@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "conditions": [
+        {
+          "condition": "minecraft:survives_explosion"
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "chronicles_of_steel:armory_stand"
+        }
+      ],
+      "rolls": 1.0
+    }
+  ],
+  "random_sequence": "chronicles_of_steel:blocks/armory_stand"
+}
