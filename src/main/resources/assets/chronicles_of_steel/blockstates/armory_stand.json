@@ -1,0 +1,20 @@
+{
+  "multipart": [
+    {
+      "when": { "facing": "north" },
+      "apply": { "model": "chronicles_of_steel:block/armory_stand" }
+    },
+    {
+      "when": { "facing": "east" },
+      "apply": { "model": "chronicles_of_steel:block/armory_stand", "y": 90 }
+    },
+    {
+      "when": { "facing": "south" },
+      "apply": { "model": "chronicles_of_steel:block/armory_stand", "y": 180 }
+    },
+    {
+      "when": { "facing": "west" },
+      "apply": { "model": "chronicles_of_steel:block/armory_stand", "y": 270 }
+    }
+  ]
+}
